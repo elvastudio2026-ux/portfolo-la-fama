@@ -1,0 +1,6 @@
+{
+  "name": "La Fama - Restaurant",
+  "description": "Landing page pour le restaurant La Fama à Bouzareah",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
