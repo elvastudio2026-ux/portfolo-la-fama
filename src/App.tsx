@@ -424,7 +424,7 @@ export default function App() {
             {/* Logo */}
             <div className="flex-shrink-0 flex items-center gap-2">
               <span className="text-2xl text-white font-serif tracking-wide">
-                La Fama
+                Le Restaurant
               </span>
             </div>
 
@@ -441,11 +441,11 @@ export default function App() {
             {/* Desktop CTA */}
             <div className="hidden md:flex items-center gap-4">
               <a 
-                href="tel:0661667345" 
+                href="tel:0555000000" 
                 className="text-slate-300 hover:text-white font-medium transition-colors flex items-center gap-2"
               >
                 <Phone className="w-4 h-4" />
-                <span>0661 66 73 45</span>
+                <span>0555 00 00 00</span>
               </a>
               <button 
                 onClick={() => setIsReservationModalOpen(true)}
@@ -486,11 +486,11 @@ export default function App() {
                 <a href="#contact" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2 rounded-md text-base font-medium text-slate-300 hover:text-white hover:bg-white/5">Contact</a>
                 <div className="mt-4 space-y-3">
                   <a 
-                    href="tel:0661667345" 
+                    href="tel:0555000000" 
                     className="flex items-center justify-center gap-2 w-full px-5 py-3 bg-[#1a1a1a] border border-[#2a2a2a] text-white font-medium rounded-xl shadow-md cursor-pointer"
                   >
                     <Phone className="w-5 h-5" />
-                    0661 66 73 45
+                    0555 00 00 00
                   </a>
                   <button 
                     onClick={() => setIsReservationModalOpen(true)}
@@ -536,7 +536,7 @@ export default function App() {
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-serif text-white mb-6 leading-[1.15]">
               L'expérience culinaire <br/>
               <span className="text-red-500 font-serif italic pr-2">unique</span>
-              à Bouzareah
+              à Alger Centre
             </h1>
             
             <p className="text-lg text-slate-400 max-w-md mx-auto lg:mx-0 font-light mb-10 leading-relaxed">
@@ -574,7 +574,7 @@ export default function App() {
             <div className="relative w-full max-w-[500px] aspect-square rounded-full">
               <img 
                 src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80" 
-                alt="Plat La Fama" 
+                alt="Plat Le Restaurant" 
                 className="absolute inset-0 w-full h-full object-cover rounded-full shadow-[0_0_60px_rgba(234,88,12,0.15)] border-4 border-[#1a1a1a]"
               />
             </div>
@@ -982,10 +982,10 @@ export default function App() {
             {/* Brand Info */}
             <div className="space-y-6 lg:pr-6">
               <div className="flex items-center gap-2">
-                <span className="text-3xl font-serif tracking-wide">La Fama</span>
+                <span className="text-3xl font-serif tracking-wide">Le Restaurant</span>
               </div>
               <p className="text-slate-400 text-sm leading-relaxed">
-                Le rendez-vous incontournable des gourmands à Bouzareah. Qualité, générosité et ambiance conviviale vous attendent.
+                Le rendez-vous incontournable des gourmands à Alger Centre. Qualité, générosité et ambiance conviviale vous attendent.
               </p>
               <div className="flex flex-wrap items-center gap-4 text-slate-300 text-sm">
                 <span className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-orange-500" /> Sur place</span>
@@ -1008,7 +1008,7 @@ export default function App() {
                   <Phone className="w-5 h-5 text-orange-500 mt-0.5" />
                   <div>
                     <p className="text-white mb-1">Téléphone</p>
-                    <a href="tel:0661667345" className="hover:text-white transition-colors">0661 66 73 45</a>
+                    <a href="tel:0555000000" className="hover:text-white transition-colors">0555 00 00 00</a>
                   </div>
                 </li>
               </ul>
@@ -1021,11 +1021,11 @@ export default function App() {
                 Appelez-nous directement pour vos commandes à emporter ou vos réservations.
               </p>
               <a 
-                href="tel:0661667345"
+                href="tel:0555000000"
                 className="inline-flex items-center justify-center gap-3 w-full px-6 py-4 bg-white border-2 border-red-600 text-red-600 hover:bg-red-50 font-bold rounded-xl transition-all hover:scale-105"
               >
                 <Phone className="w-5 h-5" />
-                <span className="text-lg">0661 66 73 45</span>
+                <span className="text-lg">0555 00 00 00</span>
               </a>
               <button 
                 onClick={() => setIsReservationModalOpen(true)}
@@ -1042,7 +1042,7 @@ export default function App() {
               <ul className="space-y-4 mb-6 text-slate-400 text-sm">
                 <li className="flex items-start gap-4">
                   <MapPin className="w-5 h-5 text-orange-500 mt-0.5" />
-                  <p>17 Rue Ali Remli,<br />Bouzareah 16032, Alger</p>
+                  <p>123 Avenue Imaginaire,<br />16000, Alger</p>
                 </li>
               </ul>
               <a 
@@ -1059,7 +1059,7 @@ export default function App() {
           </div>
 
           <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-            <p>&copy; {new Date().getFullYear()} La Fama Restaurant. Tous droits réservés.</p>
+            <p>&copy; {new Date().getFullYear()} Le Restaurant Restaurant. Tous droits réservés.</p>
             <div className="flex items-center gap-4">
               <a 
                 href="https://eyes.nasa.gov/apps/exo/" 
@@ -1121,7 +1121,7 @@ export default function App() {
                   <form action="https://api.web3forms.com/submit" method="POST" onSubmit={handleReservationSubmit} className="space-y-5">
                     {/* Access key is prepended in the JS handler, but added here for non-JS progressive enhancement */}
                     <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
-                    <input type="hidden" name="subject" value="Nouvelle Réservation - La Fama" />
+                    <input type="hidden" name="subject" value="Nouvelle Réservation - Le Restaurant" />
                     
                     <div>
                       <label htmlFor="name" className="block text-sm font-medium text-slate-700 mb-1.5">Nom complet</label>
@@ -1130,7 +1130,7 @@ export default function App() {
                     
                     <div>
                       <label htmlFor="phone" className="block text-sm font-medium text-slate-700 mb-1.5">Téléphone</label>
-                      <input type="tel" id="phone" name="phone" required className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all bg-slate-50" placeholder="0661 66 73 45" />
+                      <input type="tel" id="phone" name="phone" required className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all bg-slate-50" placeholder="0555 00 00 00" />
                     </div>
                     
                     <div className="grid grid-cols-2 gap-4">
@@ -1167,7 +1167,7 @@ export default function App() {
                       )}
                     </button>
                     <p className="text-center mt-4 text-xs text-slate-400">
-                      Vous pouvez aussi réserver par téléphone au 0661 66 73 45
+                      Vous pouvez aussi réserver par téléphone au 0555 00 00 00
                     </p>
                   </form>
                 )}
